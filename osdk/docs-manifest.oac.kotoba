@@ -1,0 +1,60 @@
+; Markdown Documentation OaC Manifest for cloud-itonami/app-itonami-cloud-itonami-isic-960
+; Metadata + SHA-256 index only (full-text-held: false, ADR-0093 safe).
+
+(ontology cloud.itonami.isic960.docs
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:authority "cloud-itonami/app-itonami-cloud-itonami-isic-960")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba"])
+  (:md-count 8)
+  (:full-text-held false)
+
+  (instance :gov/DocumentationArtifact :md/doc-1
+    (:md/path "CODE_OF_CONDUCT.md")
+    (:md/role :doc)
+    (:md/bytes 1872)
+    (:md/sha256 "e0421fa5a42baf1f8e4089acfebd6f704725859a146f4755f75f6b7497e9e91d"))
+
+  (instance :gov/DocumentationArtifact :md/doc-2
+    (:md/path "CONTRIBUTING.md")
+    (:md/role :doc)
+    (:md/bytes 1749)
+    (:md/sha256 "5a20905c0962dcc677df03ed98fda99e5ddc94b44b05983aab8deea1a782c37f"))
+
+  (instance :gov/DocumentationArtifact :md/doc-3
+    (:md/path "GOVERNANCE.md")
+    (:md/role :doc)
+    (:md/bytes 2300)
+    (:md/sha256 "53239652257e187f9aa0eb675922d3d7fc99bfab0c56b3d662388f62787281e5"))
+
+  (instance :gov/DocumentationArtifact :md/doc-4
+    (:md/path "README.md")
+    (:md/role :readme)
+    (:md/bytes 3299)
+    (:md/sha256 "04bb2576398cbf8fd56c7cdb3d16f3583592daeb931c6d2e04a2e873bc819974"))
+
+  (instance :gov/DocumentationArtifact :md/doc-5
+    (:md/path "SECURITY.md")
+    (:md/role :doc)
+    (:md/bytes 2446)
+    (:md/sha256 "f9025787abc4476b5a767ac3d96969f580bc3c854038551c01cf55ca53198bb9"))
+
+  (instance :gov/DocumentationArtifact :md/doc-6
+    (:md/path "app/README.md")
+    (:md/role :readme)
+    (:md/bytes 3308)
+    (:md/sha256 "a168d77c8d9299e51bfab76e92f1d51f689094b6a569ff3a36cc877f13cce4e4"))
+
+  (instance :gov/DocumentationArtifact :md/doc-7
+    (:md/path "docs/business-model.md")
+    (:md/role :doc)
+    (:md/bytes 5061)
+    (:md/sha256 "f9f993b34cabcb03b6ec315c514fc9b578606341cc9284621db446b0ae5def79"))
+
+  (instance :gov/DocumentationArtifact :md/doc-8
+    (:md/path "docs/operator-quickstart.md")
+    (:md/role :doc)
+    (:md/bytes 1228)
+    (:md/sha256 "bebbd5cffbd6493d161c2be7aced49e11c03a7dd3599b53a3b062d63a1c2cc72"))
+
+)
